@@ -8,4 +8,4 @@ focused on health data security.
 | Day | Topic | Tools |
 | --- | --- | | --- |
 | 01 | SAST basics | Bandit |
-
+| 03 | Secrets Management | python-decouple, gitleaks | 
